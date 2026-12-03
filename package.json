@@ -1,0 +1,14 @@
+{
+  "name": "enviar-email-ses",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "send:test": "node --env-file-if-exists=.env src/send-sample.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@aws-sdk/client-sesv2": "^3.1184.0"
+  }
+}
